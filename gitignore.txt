@@ -1,0 +1,5 @@
+version 0.0.0 : 
+Buttons not working
+design needs reworking
+color scheming not the best
+shall be looked soon
